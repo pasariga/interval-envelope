@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interval-envelope"
+version = "0.1.0a1"
+description = "Sharp bounds and checkable witnesses for overlapping interval totals"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[tool.setuptools]
+packages = ["interval_envelope"]
+
+[tool.setuptools.package-data]
+interval_envelope = ["py.typed"]

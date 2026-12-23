@@ -1,0 +1,7 @@
+include LICENSE README.md
+recursive-include examples *.py
+recursive-include tests *.py *.json
+recursive-include evidence *.py *.md
+include evidence/bike-result.json
+exclude evidence/npm-cache.json
+global-exclude *.py[cod]

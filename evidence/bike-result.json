@@ -1,0 +1,40 @@
+{
+  "input_sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "days_received": 731,
+  "complete_days": 655,
+  "queries": 15720,
+  "all_hidden_counts_contained": true,
+  "exact_bounds_with_overlap": 0,
+  "native_scipy_fw_matches": 15720,
+  "highs_lp_bound_pairs": 50,
+  "strictly_narrower": 13098,
+  "median_width_plain": 1231.5,
+  "median_width_overlap": 347.0,
+  "mean_width_plain": 1197.3309160305344,
+  "mean_width_overlap": 515.7728371501272,
+  "threshold": 100,
+  "disjoint_decidable": 1500,
+  "overlap_decidable": 3192,
+  "uniform_disagrees_with_actual": 1675,
+  "example": [
+    {
+      "date": "2011-01-10",
+      "hour": 18,
+      "actual": 155,
+      "uniform": 67.33333333333333,
+      "plain": [
+        0,
+        404
+      ],
+      "with_overlap": [
+        150,
+        166
+      ]
+    }
+  ],
+  "seconds_python_compile_and_bounds": 0.4203766870018626,
+  "seconds_scipy_from_compiled_model_to_dense_apsp": 0.3399005860002262,
+  "seconds_scipy_50_lp_pairs_with_rebuild": 0.332316580999759
+}
